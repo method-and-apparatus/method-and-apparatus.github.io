@@ -21,5 +21,6 @@
 
 - [Blog](https://blog.debedb.com): Gregory Golberg's blog.
 - [LinkedIn](https://www.linkedin.com/in/ggolberg/): His profile.
+- [GitHub](https://github.com/debedb): His personal account. Voitta's repositories are under voitta-ai.
 - [Voitta AI](https://voitta.ai): Gregory has been a co-founder since March 2025. Voitta builds open-source AI tools that run on your own machines.
 - [Voitta on GitHub](https://github.com/voitta-ai): The public repositories.
