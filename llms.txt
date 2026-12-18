@@ -1,0 +1,25 @@
+# Method & Apparatus
+
+> Method & Apparatus is Gregory Golberg's fractional CTO practice for small businesses that run on manual work: paperwork retyped by hand, spreadsheets passed around by email, and software nobody in the building can reason about.
+
+- The work on offer is fractional CTO service, technical due diligence, architecture reviews, and AI where it pays. Mostly that means reading, extracting and structuring the documents people now handle by hand.
+- The aim is fewer tools, not more, and a system the business owns and can run without him.
+- Gregory has worked in software for 30 years, with two exits as founding CTO. He still writes the code.
+- Contact: gregory@methodandapparatus.com
+
+## Site
+
+- [Home page](https://methodandapparatus.com/): The offer, what the work covers, Gregory's background and the domains he works in.
+- [Privacy Policy](https://methodandapparatus.com/privacy.html): What the site collects, what third parties receive when you visit, and how email, bookings and social-platform data are handled.
+- [Method & Apparatus on LinkedIn](https://www.linkedin.com/company/method-and-apparatus/): The company page.
+
+## Contact
+
+- [Book a time](https://cal.com/gregory.golberg): Gregory's calendar. The first conversation is free.
+
+## Gregory Golberg
+
+- [Blog](https://blog.debedb.com): Gregory Golberg's blog.
+- [LinkedIn](https://www.linkedin.com/in/ggolberg/): His profile.
+- [Voitta AI](https://voitta.ai): Gregory has been a co-founder since March 2025. Voitta builds open-source AI tools that run on your own machines.
+- [Voitta on GitHub](https://github.com/voitta-ai): The public repositories.
